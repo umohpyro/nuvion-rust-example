@@ -1,0 +1,18 @@
+<style>
+:root { color-scheme: light dark; --ground: #fbf7f5; --card: #fff; --ink: #300402; --muted: #6f504c; --line: #e6d2cb; --accent: #d3166a; }
+@media (prefers-color-scheme: dark) { :root { --ground: #0f0302; --card: #170706; --ink: #ededed; --muted: #b3a39f; --line: #36201c; } }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { letter-spacing: -0.03em; margin-bottom: 0; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.25rem; margin-top: 1rem; }
+h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+p.muted, small { color: var(--muted); }
+label { display: block; margin: .6rem 0 .2rem; }
+input, select { box-sizing: border-box; width: 100%; padding: .6rem; font: inherit; color: inherit; background: var(--ground); border: 1px solid var(--line); border-radius: 10px; }
+button { margin-top: .8rem; padding: .6rem 1.2rem; font: inherit; color: #fff; background: var(--accent); border: 0; border-radius: 999px; cursor: pointer; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+li:first-child { border-top: 0; }
+code { overflow-wrap: anywhere; }
+.alert { border-color: var(--accent); }
+</style>
